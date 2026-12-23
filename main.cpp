@@ -1,17 +1,36 @@
 #include <iostream>
 #include <vector>
+#include <string>
 
+using std::cout; // dont hav tot put std namespace
+using std::endl;
 
 int main () {
 
-    std::cout << "Welcome to your Playlist" << std::endl;
 
+    std::string songinput; // variable to store user song 
+
+    cout << "Welcome to your Playlist" << endl;
+
+    cout << "Enter song title: ";
+    std::cin >> songinput; 
+
+    // vector start up
+
+    std::vector<std::string> songs = {
+
+    };
+    
+    songs.push_back(songinput);
+
+    // print out vector element to check
+
+    cout << songs.at(0) << endl; // prints at the first element in vector
+    
     return 0;
 }
 
-
 /* 
-
 Functions ( what it does )
 ----
 . Store users songs
