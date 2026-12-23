@@ -7,26 +7,30 @@ using std::endl;
 
 int main () {
 
-
     std::string songinput; // variable to store user song 
-
-    cout << "Welcome to your Playlist" << endl;
-
-    cout << "Enter song title: ";
-    std::cin >> songinput; 
 
     // vector start up
 
-    std::vector<std::string> songs = {
+    std::vector<std::string> songs = { // vector saves songs here 
 
     };
-    
-    songs.push_back(songinput);
 
-    // print out vector element to check
+    while (true) { // keeps on repeating 
 
-    cout << songs.at(0) << endl; // prints at the first element in vector
+        cout << "Welcome to your Playlist" << endl;
+
+        cout << "Enter song title: ";
+        std::cin >> songinput; 
+
+        songs.push_back(songinput); // when user inputs song, song will be added at theend of input 
+
+        // print out vector element to check
+
+        cout << songs.at(0) << endl; // prints out the first element in vector
     
+    }
+
+
     return 0;
 }
 

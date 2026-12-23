@@ -7,7 +7,7 @@
       "request": "launch",
       "args": [],
       "stopAtEntry": false,
-      "externalConsole": true,
+      "externalConsole": false, // 'false' stops vs code from opening external terminals 
       "cwd": "c:/Users/tkbes/OneDrive/Desktop/C++ Coding/Music-Playlist",
       "program": "c:/Users/tkbes/OneDrive/Desktop/C++ Coding/Music-Playlist/build/Debug/outDebug",
       "MIMode": "gdb",
