@@ -1,0 +1,4 @@
+
+# ignores all exe files (* sign means for all)
+
+*.exe
