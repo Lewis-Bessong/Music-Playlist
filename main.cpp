@@ -11,7 +11,7 @@ int main () {
 
     // vector start up
 
-    std::vector<std::string> songs = { // vector saves songs here 
+    std::vector<std::string> songs = { // vector saves songs here (container for user songs)
 
     };
 
@@ -26,8 +26,13 @@ int main () {
 
         // print out vector element to check
 
-        cout << songs.at(0) << endl; // prints out the first element in vector
+        for (int i = 0; i < songs.size(); i++) { // what does this really mean ? 
+
+            cout << "- " << songs.at(i) << endl; // goes thru and prints out all elements inside vector
+
+            // do i need a '/n' here ?
     
+        }
     }
 
 
