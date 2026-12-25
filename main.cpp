@@ -2,7 +2,7 @@
 #include <vector>
 #include <string>
 
-using std::cout; // dont hav tot put std namespace
+using std::cout; // dont have to put std namespace
 using std::endl;
 
 int main () {
@@ -22,7 +22,7 @@ int main () {
         cout << "Enter song title: ";
         std::cin >> songinput; 
 
-        songs.push_back(songinput); // when user inputs song, song will be added at theend of input 
+        songs.push_back(songinput); // when user inputs song, song will be added at the end of vector 
 
         // print out vector element to check
 
@@ -34,6 +34,16 @@ int main () {
     
         }
     }
+
+
+    // DEVELOPMENT COMMENT
+
+    /* 
+        - Section for user choosing a song to play
+        - Section for users next options (menu) 
+        - look over comments
+
+    */
 
 
     return 0;
