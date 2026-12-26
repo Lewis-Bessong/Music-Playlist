@@ -5,6 +5,28 @@
 using std::cout; // dont have to put std namespace
 using std::endl;
 
+class MP3 { // blueprint for music playlist features
+
+    public: // can be used outside class (main)
+
+        // attributes ( )
+
+        std::string song;
+        std::string artist;
+
+
+        // methods (Thigns it can do / its uses)
+
+            // Menu
+            // Add songs
+            // Remove songs
+
+
+    private:
+
+};
+
+
 int main () {
 
     std::string songinput; // variable to store user song 
@@ -36,14 +58,17 @@ int main () {
     }
 
 
-    // DEVELOPMENT COMMENT
+    // DEVELOPMENT COMMENT (do 2 at a time)
 
     /* 
         - Section for user choosing a song to play
         - Section for users next options (menu) 
         - look over comments
+        - improve user input (include spaces)
 
     */
+
+
 
 
     return 0;
