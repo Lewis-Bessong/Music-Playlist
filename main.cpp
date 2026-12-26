@@ -5,13 +5,13 @@
 using std::cout; // dont have to put std namespace
 using std::endl;
 
-class MusicPod { // blueprint for music playlist features
+class MusicPod { // blueprint/layout for the MusicPod
 
     public: // can be used outside class (main)
 
         std::vector<std::string> songs; // vector saves songs here (container for user songs)
 
-        // === attributes (The traits of what a music player has) ===
+        // === attributes (The traits of what a MusicPod) ===
 
         std::string songinput; // user input song 
         std::string song; // song in user playlist
@@ -58,14 +58,17 @@ class MusicPod { // blueprint for music playlist features
 
 int main () {
 
-    // Class objects 
-    MusicPod SongAdd; // Object of class (meaning of object?)
+    // Class objects (The use/new data created based on class layout )
+
+    MusicPod Playlsit; // This playlsit has traits of songs and artist, and also has methods/functions of adding songs.
 
     cout << "MPOD" << endl;
     cout << "-------" << endl;
-    cout << "The playspace for your music" << endl;
+    cout << "The playspace for your music\n" << endl;
+
+    // use of conditional statements here ? 
     
-    SongAdd.Add(); // (method used) 
+    Playlsit.Add(); // (method used) 
 
 
     return 0;
