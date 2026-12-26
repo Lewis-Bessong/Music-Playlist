@@ -5,35 +5,33 @@
 using std::cout; // dont have to put std namespace
 using std::endl;
 
-class MP3 { // blueprint for music playlist features
+class MusicPod { // blueprint for music playlist features
 
     public: // can be used outside class (main)
 
         std::vector<std::string> songs; // vector saves songs here (container for user songs)
 
-        // attributes ( )
+        // === attributes (The traits of what a music player has) ===
 
         std::string songinput; // user input song 
         std::string song; // song in user playlist
         std::string artist; // artist of song in playlist 
 
 
-        // methods (Thigns it can do / its uses)
+        // === Methods (Things it can do / its uses) ===
 
             // Add songs
 
             int Add() { // use to add songs 
 
                 // need while loop?
-
-                cout << "Welcome to your Playlist" << endl;
-
+                
                 cout << "Enter song title: ";
                 std::cin >> songinput;
 
                 songs.push_back(songinput); // when user inputs song, song will be added at the end of vector 
 
-                // print out vector element to check
+                // print out vector element to check (Might be used for another class method)
 
                 for (int i = 0; i < songs.size(); i++) { // what does this really mean ? 
 
@@ -43,6 +41,7 @@ class MP3 { // blueprint for music playlist features
     
                 }
 
+                return 0;
             };
 
             // Remove songs
@@ -59,7 +58,14 @@ class MP3 { // blueprint for music playlist features
 
 int main () {
 
+    // Class objects 
+    MusicPod SongAdd; // Object of class (meaning of object?)
 
+    cout << "MPOD" << endl;
+    cout << "-------" << endl;
+    cout << "The playspace for your music" << endl;
+    
+    SongAdd.Add(); // (method used) 
 
 
     return 0;

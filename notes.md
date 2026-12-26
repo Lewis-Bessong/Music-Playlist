@@ -4,8 +4,8 @@
 
 ### To Do
 
-1. Rename project (should fit with class)
-2. look over comments
+1. 
+2. 
 3. improve user input (include spaces)
 4. improve class 
 
