@@ -15,7 +15,7 @@ int main () {
 
     };
 
-    while (true) { // keeps on repeating 
+    while (true) { // keeps on repeating
 
         cout << "Welcome to your Playlist" << endl;
 
